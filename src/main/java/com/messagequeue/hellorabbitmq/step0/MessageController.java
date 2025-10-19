@@ -16,6 +16,7 @@ public class MessageController {
     @PostMapping("/send")
     public String sendMeaage(@RequestBody String message){
         sender.send(message);
+
         return "[#] Message sent successfully!"+ message;
     }
 
